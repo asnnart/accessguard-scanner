@@ -1,0 +1,30 @@
+{
+  "name": "accessguard-scanner",
+  "version": "1.0.0",
+  "description": "Web accessibility scanner that runs a WCAG 2.2 AA audit against a live URL using Playwright and axe-core.",
+  "type": "module",
+  "bin": {
+    "accessguard": "src/scan.js"
+  },
+  "scripts": {
+    "scan": "node src/scan.js",
+    "postinstall": "playwright install chromium"
+  },
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "axe-core",
+    "playwright",
+    "scanner"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@axe-core/playwright": "^4.10.1",
+    "playwright": "^1.50.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
